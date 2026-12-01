@@ -110,6 +110,11 @@ zentinel bundle install content-scanner
 Downloads the release binary pinned in Zentinel's bundle lock and installs it as `zentinel-content-scanner-agent`.
 
 > [!WARNING]
+> Up to `0.6.0`, `body.content_types` was matched case-sensitively, so a
+> request whose `Content-Type` differed only in case (`APPLICATION/JSON`) was
+> not scanned. Fixed in `0.6.1` (#12); use `0.6.1` or later.
+
+> [!WARNING]
 > Up to `0.5.0`, a request without a `Content-Type` (or with one naming no
 > media type) was never scanned, even with `content_types` empty, so an upload
 > sent without the header reached the upstream unscanned; and a request marked
