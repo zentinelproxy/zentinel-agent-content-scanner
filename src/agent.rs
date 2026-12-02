@@ -884,6 +884,8 @@ mod tests {
             response_body_size: 0,
             upstream_attempts: 1,
             error: None,
+            upstream: None,
+            from_cache: false,
         }
     }
 
