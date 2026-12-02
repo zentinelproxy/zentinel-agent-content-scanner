@@ -1,6 +1,6 @@
 [package]
 name = "zentinel-agent-content-scanner"
-version = "0.6.1"
+version = "0.6.2"
 edition = "2021"
 authors = ["Zentinel Core Team"]
 description = "Content Scanner agent for Zentinel - malware scanning with ClamAV"
@@ -10,7 +10,7 @@ keywords = ["zentinel", "content-scanner", "malware", "clamav", "security"]
 categories = ["network-programming", "web-programming"]
 
 [dependencies]
-zentinel-agent-protocol = "0.6"
+zentinel-agent-protocol = "0.6.69"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util"] }
 async-trait = "0.1"
 serde = { version = "1", features = ["derive"] }
